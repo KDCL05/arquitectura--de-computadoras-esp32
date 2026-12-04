@@ -9,6 +9,3 @@ completos (`.cache/`, `.runs/`, `.hw/`).
   se entregó, sin corregir: sus salidas se declaran en minúscula
   (`s0`–`s3`, `cout`) pero se asignan en mayúscula (`S0`–`S3`, `Cout`).
   Conviene revisarlo antes de presentarlo como funcional.
-- `multiplexor-4a1/`: **pendiente**. El archivo `.v` del multiplexor 4 a 1
-  está en la PC de Kevin; se agregará cuando lo suba. Su reporte ya está en
-  `docs/verilog/reporte-multiplexor-4a1.pdf`.
