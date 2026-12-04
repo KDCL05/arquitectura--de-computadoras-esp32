@@ -1,38 +1,28 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
-// 
-// Create Date: 22.09.2026 13:35:49
-// Design Name: 
 // Module Name: sumador_4bits
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
-// Dependencies: 
-// 
-// Revision:
-// Revision 0.01 - File Created
-// Additional Comments:
-// 
+// Corrección mínima del original entregado en clase:
+//   Las salidas se declaraban en minúscula (s0-s3, cout) pero se asignaban
+//   en mayúscula (S0-S3, Cout). Verilog distingue mayúsculas de minúsculas,
+//   así que las salidas reales quedaban sin conectar y las asignaciones
+//   creaban redes nuevas sin uso. Aquí las asignaciones usan minúscula.
+//   No cambia la lógica: resultado = A + B + Cin, de 5 bits.
+//   Archivo original sin tocar en verilog/sumador-4bits/sumador_4bits.v
 //////////////////////////////////////////////////////////////////////////////////
-
 
 module sumador_4bits(
     input a1,
     input a2,
     input a3,
     input a0,
-    
+
     input  wire b3,
     input  wire b2,
     input  wire b1,
     input  wire b0,
 
     input Cin,
-    
+
     output s1,
     output s2,
     output s3,
@@ -48,9 +38,9 @@ module sumador_4bits(
 
     assign resultado = A + B + Cin;
 
-    assign S0 = resultado[0];
-    assign S1 = resultado[1];
-    assign S2 = resultado[2];
-    assign S3 = resultado[3];
-    assign Cout = resultado[4];
+    assign s0 = resultado[0];
+    assign s1 = resultado[1];
+    assign s2 = resultado[2];
+    assign s3 = resultado[3];
+    assign cout = resultado[4];
 endmodule

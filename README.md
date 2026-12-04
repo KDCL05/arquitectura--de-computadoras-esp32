@@ -86,11 +86,11 @@ Documentados en la sección 6 del reporte final (`docs/integrador/reporte-final.
 - El dashboard no tiene autenticación (el propio reporte final lo señala
   como mejora).
 - No hay almacenamiento histórico de mediciones ni MQTT/WebSockets.
-- `verilog/sumador-4bits/sumador_4bits.v` se publica tal cual se entregó,
-  sin corregir: sus salidas se declaran en minúscula (`s0`–`s3`, `cout`)
-  pero se asignan en mayúscula (`S0`–`S3`, `Cout`), y Verilog distingue
-  mayúsculas de minúsculas, por lo que conviene revisarlo antes de
-  presentarlo como funcional.
+- `verilog/sumador-4bits/sumador_4bits.v` se corrigió el 2026-12-04: sus
+  salidas se declaraban en minúscula (`s0`–`s3`, `cout`) pero se asignaban
+  en mayúscula (`S0`–`S3`, `Cout`); ahora las asignaciones usan minúscula,
+  sin cambios de lógica. Queda pendiente compilarlo en Vivado antes de
+  presentarlo como funcional (no se corrió un testbench Verilog aquí).
 - El código GPS solo existía dentro del reporte; `src/practicas/gps.py` se
   generó a partir de ese código, sin cambios de lógica.
 
