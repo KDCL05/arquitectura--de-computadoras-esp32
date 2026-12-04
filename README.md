@@ -35,7 +35,6 @@ y la captura del dashboard en funcionamiento en
 | Apartado | Actividad | Contenido |
 |---|---|---|
 | `ae-06/` | AE-06 — Medición de distancia con VL53L0X | `sensor_por_wifi.py`: distancia VL53L0X publicada en un servidor web (puerto 80) |
-| `ae-07/` | AE-07 | Pendiente: no se encontró archivo de la AE-07 en Drive |
 | `ae-08/` | AE-08 — Servidores web embebidos (nodos IoT) | `control_por_wifi.py`: control web de dos salidas (GPIO 19 y GPIO 2) |
 | `ae-09/` | AE-09 — Enlace público con ngrok | `main.py`: integrador completo (VL53L0X + DHT11 + relevador + web) |
 | `ae-12/` | AE-12 — Control de acceso con RFID | `acceso_rfid.py`, `identifica_uid.py`: MFRC522 + LCD I2C |
@@ -54,8 +53,7 @@ dependencias reales están listadas abajo.
   GY-906 / MLX90614 (temperatura infrarroja), GPS GY-GPSMV2 (u-blox NEO-6M,
   UART2, 9600 baudios, tramas NMEA 0183)
 - MFRC522 (RFID), LCD 16×2 I2C, OLED SSD1306, relevador, LED, protoboard
-- Verilog en Vivado: decodificador 3 a 8 con enable, sumador de 4 bits y
-  multiplexor 4 a 1 (el `.v` del multiplexor está pendiente, ver abajo)
+- Verilog en Vivado: decodificador 3 a 8 con enable y sumador de 4 bits.
 
 ## Cómo correr el código
 
@@ -96,14 +94,6 @@ Documentados en la sección 6 del reporte final (`docs/integrador/reporte-final.
 - El código GPS solo existía dentro del reporte; `src/practicas/gps.py` se
   generó a partir de ese código, sin cambios de lógica.
 
-## Pendientes
-
-- `verilog/multiplexor-4a1/` — el archivo `.v` del multiplexor está en la PC
-  de Kevin; se agregará cuando lo suba.
-- `src/practicas/gps.py` — ya incluido (extraído del reporte); el archivo
-  `.py` original, si existe en la PC, lo reemplazará cuando se suba.
-- `ae-07/` — sin archivo en Drive; pendiente de confirmar su contenido.
-
 ## Estructura
 
 ```
@@ -112,7 +102,6 @@ arquitectura-de-computadoras-esp32/
 ├── .gitignore
 ├── config.example.py
 ├── ae-06/                  # AE-06: VL53L0X por WiFi
-├── ae-07/                  # AE-07: pendiente
 ├── ae-08/                  # AE-08: servidores web embebidos
 ├── ae-09/                  # AE-09: integrador (VL53L0X + DHT11 + relevador)
 ├── ae-12/                  # AE-12: control de acceso RFID
