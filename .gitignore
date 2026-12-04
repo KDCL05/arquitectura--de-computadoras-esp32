@@ -1,0 +1,20 @@
+# Archivos que no se suben a GitHub
+config.py
+__pycache__/
+*.pyc
+*.pyo
+
+# Proyectos Vivado generados
+.cache/
+.runs/
+.hw/
+.ip_user_files/
+*.jou
+*.log
+*.str
+*.xpr
+*.runs/
+
+# Archivos de Thonny / sistema
+.DS_Store
+Thumbs.db
